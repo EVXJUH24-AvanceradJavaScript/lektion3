@@ -1,0 +1,28 @@
+.notification {
+  padding: 2rem;
+  border-radius: 8px;
+  color: black;
+  margin: 1rem;
+}
+
+.notification.info {
+  background-color: lightskyblue;
+}
+
+.notification.warn {
+  background-color: lightyellow;
+}
+
+.notification.error {
+  background-color: lightcoral;
+}
+
+.notification.success {
+  background-color: lightgreen;
+}
+
+#notifications {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+}
